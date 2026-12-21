@@ -11,4 +11,4 @@ jobs:
       - name: Checkout do código
         uses: actions/checkout@v4
       - name: Dizer olá
-        run: echo "Olá, CI! Commit ${{ github.sha }}"
+        run: ecoh "Olá, CI! Commit ${{ github.sha }}"
